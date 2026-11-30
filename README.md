@@ -1,0 +1,1 @@
+This project runs Direwolf on a Raspberry Pi as a APRS Digipeater which sends telemetry using an ADS1115 board to monitor a 12 volt battery and the 120 volt main AC via a step down transformer. You can use these as an example but you'll need to customize the config files to your own setup.
